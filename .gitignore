@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+work/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+.DS_Store
+Thumbs.db
